@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Localisation GPS</string>
+
+    <!-- Messages pour le GPS -->
+    <string name="provider_enabled">Le provider %s est maintenant activé</string>
+    <string name="provider_disabled">Le provider %s est maintenant désactivé</string>
+    <string name="provider_new_status">Le provider %1$s a changé de statut : %2$s</string>
+    <string name="new_location">📍 Nouvelle position :\nLat = %.6f\nLon = %.6f\nAlt = %.1f m\nPrécision = ±%.1f m</string>
+
+    <!-- Messages généraux -->
+    <string name="permission_required">Permission de localisation requise</string>
+    <string name="gps_required">Veuillez activer le GPS</string>
+    <string name="send_success">Position envoyée au serveur ✓</string>
+    <string name="send_error">Erreur d\'envoi au serveur</string>
+</resources>
