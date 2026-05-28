@@ -1,4 +1,4 @@
-# TP12 — Localisation Temps Réel via GPS, Envoi des Coordonnées vers un Serveur Distant et Affichage sur Google Maps
+# LAB12 — Localisation Temps Réel via GPS, Envoi des Coordonnées vers un Serveur Distant et Affichage sur Google Maps
 
 <p align="center">
   <strong>Programmation Mobile — Android avec Java</strong><br>
